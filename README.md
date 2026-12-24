@@ -1,9 +1,23 @@
 # PoWFaucet
 <img src="https://faucets.pk910.de/images/logo-cat-small.png" height="90px" />
 
+<div align="center">
+
+## Base Sepolia Faucet
+
+<span style="background: linear-gradient(90deg, #0052ff, #8b5cf6, #ec4899, #f97316, #22c55e); -webkit-background-clip: text; color: transparent;">
+  <strong>Fast, secure proof-of-work ETH for Base Sepolia testnets</strong>
+</span>
+
+[![Network: Base Sepolia](https://img.shields.io/badge/Network-Base%20Sepolia-0052FF?style=for-the-badge)](https://base.org)
+[![Proof of Work](https://img.shields.io/badge/Protection-Proof%20of%20Work-8B5CF6?style=for-the-badge)](#why)
+
+</div>
+
 [![GitHub release (latest by date)](https://img.shields.io/github/v/release/pk910/PoWFaucet?label=Latest%20Release)](https://github.com/pk910/PoWFaucet/releases/latest)
 [![codecov](https://codecov.io/gh/pk910/PoWFaucet/branch/master/graph/badge.svg)](https://codecov.io/gh/pk910/PoWFaucet)
 
+---
 
 Modularized faucet for EVM chains with different protection methods (Captcha, Mining, IP, Mainnet Balance, Gitcoin Passport and more)
 
@@ -30,6 +44,13 @@ For a more detailed description, take a look into the [Project Wiki](https://git
     </tr>
   </thead>
   <tbody>
+    <tr>
+      <td><strong>Base Sepolia</strong></td>
+      <td><a href="https://sepolia.basescan.org">Base Sepolia Explorer</a></td>
+      <td>
+        <a href="https://base.org"><img alt="Base Network" src="https://img.shields.io/badge/Base-Sepolia-0052FF?style=flat-square" /></a>
+      </td>
+    </tr>
     <tr>
       <td><a href="https://github.com/eth-clients/sepolia">Sepolia Testnet</a></td>
       <td><a href="https://sepolia-faucet.pk910.de">https://sepolia-faucet.pk910.de</a></td>
